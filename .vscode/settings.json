@@ -1,3 +1,9 @@
 {
-    "java.configuration.updateBuildConfiguration": "interactive"
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "files.watcherExclude": {
+      "**/.git/objects/**": true,
+      "**/target/**": true,
+      "**/build/**": true,
+      "**/.gradle/**": true
+    }
 }
